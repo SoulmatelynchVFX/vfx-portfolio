@@ -32,7 +32,7 @@ vfx-portfolio/
 │   ├── ProjectCard.tsx   # 缩略图卡片（封面懒加载 + hover 静音预览）
 │   ├── Lightbox.tsx      # 沉浸式弹窗播放器 + 技术栈说明区
 │   ├── VideoPlayer.tsx   # 自定义播放器（进度条 / 静音 / 键盘控制 / 全屏）
-│   ├── ParticleLayer.tsx # 粒子汇聚成字（作品集底部 2026VFX 签名）
+│   ├── HeroParticles.tsx # 首屏背景粒子场（视频播放后启动）
 │   └── SmoothScroll.tsx  # Lenis 平滑滚动 + 锚点接管
 ├── lib/
 │   └── lenis.ts          # Lenis 单例（供 Lightbox stop/start）

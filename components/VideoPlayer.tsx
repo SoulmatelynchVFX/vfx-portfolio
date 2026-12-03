@@ -155,7 +155,7 @@ export default function VideoPlayer({ src, poster }: VideoPlayerProps) {
             {playing ? "暂停" : "播放"}
           </button>
           <span className="text-xs tabular-nums text-white/80">{formatTime(current)} / {formatTime(duration)}</span>
-          <button type="button" onClick={() => setMuted(!muted)} aria-label={muted ? "取消静音" : "静音"}
+          <button type="button" onClick={() => setMuted(!muted)}
             className="glass-button ml-auto h-11 shrink-0 rounded-full px-3 text-xs">{muted ? "开启声音" : "静音"}</button>
           <button ref={fullscreenButtonRef} type="button" onClick={() => void toggleFullscreen()}
             disabled={!fullscreenAvailable} aria-disabled={fullscreenAvailable && fullscreenPending ? true : undefined}

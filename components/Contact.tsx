@@ -26,14 +26,15 @@ export default function Contact() {
       <div className="contact-inner">
         <motion.h2
           id="contact-title"
+          aria-label={headlineLines.join("")}
           variants={headline}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.35 }}
           className="contact-title-reveal"
         >
-          {headlineLines.map((line, lineIndex) => (
-            <span key={line} className="contact-title-line">
+          {headlineLines.map((line) => (
+            <span key={line} aria-hidden="true" className="contact-title-line">
               {Array.from(line).map((glyph, glyphIndex) => (
                 <span key={`${glyph}-${glyphIndex}`} className="contact-title-mask">
                   <motion.span variants={character} className="contact-title-glyph">

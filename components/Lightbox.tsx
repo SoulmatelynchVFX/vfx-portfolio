@@ -50,7 +50,7 @@ export default function Lightbox({ projects, index, onClose, onNavigate, filterB
   const closeRef = useRef<HTMLButtonElement>(null);
 
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const chrome = "";
+
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -105,7 +105,7 @@ export default function Lightbox({ projects, index, onClose, onNavigate, filterB
     >
       <div className="lightbox-content relative z-10 w-full max-w-6xl animate-lightbox-in">
         {/* 顶栏：分类 · 年份 + 序号 + 关闭（液态玻璃面板） */}
-        <div className={`lightbox-header glass-panel mb-4 rounded-[22px] p-[12px_18px] ${chrome}`}>
+        <div className="lightbox-header glass-panel mb-4 rounded-[22px] p-[12px_18px]">
           <div className="flex items-center justify-between gap-4">
             <p className="truncate text-[11px] uppercase tracking-[0.3em] text-white/65">
               {categoryLabel} · {project.year}
@@ -155,7 +155,7 @@ export default function Lightbox({ projects, index, onClose, onNavigate, filterB
                 type="button"
                 onClick={() => onNavigate(prev)}
                 aria-label="上一个作品"
-                className={`lightbox-desktop-nav glass-button absolute left-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full md:flex ${chrome}`}
+                className="lightbox-desktop-nav glass-button absolute left-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full md:flex"
               >
                 <svg
                   width="16"
@@ -175,7 +175,7 @@ export default function Lightbox({ projects, index, onClose, onNavigate, filterB
                 type="button"
                 onClick={() => onNavigate(next)}
                 aria-label="下一个作品"
-                className={`lightbox-desktop-nav glass-button absolute right-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full md:flex ${chrome}`}
+                className="lightbox-desktop-nav glass-button absolute right-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full md:flex"
               >
                 <svg
                   width="16"
@@ -196,7 +196,7 @@ export default function Lightbox({ projects, index, onClose, onNavigate, filterB
         </div>
 
         {/* 下方信息区：标题 / 说明 / 技术栈（液态玻璃面板） */}
-        <div className={`glass-panel mt-6 rounded-[22px] p-[20px_24px] ${chrome}`}>
+        <div className="glass-panel mt-6 rounded-[22px] p-[20px_24px]">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <h3 className="text-2xl font-light tracking-tight text-white">{project.title}</h3>
             {hasMultiple && (

@@ -11,7 +11,7 @@ interface FilterBarProps {
 /** 分类过滤标签栏（作品集编辑式分段控件） */
 export default function FilterBar({ categories, active, onChange }: FilterBarProps) {
   return (
-    <div className="film-filter no-scrollbar -mx-4 flex gap-1 overflow-x-auto px-4 py-1 sm:mx-0 sm:px-1">
+    <div className="film-filter no-scrollbar flex max-w-full gap-1 overflow-x-auto p-1">
       {categories.map((c) => {
         const isActive = c.id === active;
         return (

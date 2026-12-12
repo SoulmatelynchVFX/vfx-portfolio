@@ -89,6 +89,8 @@ export default function VideoPlayer({ src, poster }: VideoPlayerProps) {
     const video = videoRef.current;
     if (!video) return;
     setError(""); setLoading(true); setCurrent(0); setDuration(0);
+    // Clearing the error removes the retry button; keep keyboard focus in the player.
+    playerRef.current?.focus({ preventScroll: true });
     video.src = src;
     video.load();
     play();

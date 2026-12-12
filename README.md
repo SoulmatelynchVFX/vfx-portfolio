@@ -58,3 +58,6 @@ npm run dev        # http://localhost:3000
 ## 内容维护
 
 新增或更新作品时，将视频和封面放进 `public/videos/`、`public/posters/`，再更新 `data/projects.ts` 中的条目。个人介绍和首页素材入口集中在 `data/site.ts`。
+
+
+视频加载中会显示状态提示，加载失败时可选择“重试播放”。重试后键盘焦点回到播放器，便于继续用空格、方向键或 Tab 操作。
